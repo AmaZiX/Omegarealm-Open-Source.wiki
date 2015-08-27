@@ -1,0 +1,7 @@
+# Omegarealm Open Source
+The place where the enchantments live.
+
+# Enchantment List (Currently Updating)
+### Shield
+**Applies to**: All type of armor see the Shield.java                       
+**Description**: Gives you an extra heart as the following expression: **2 (2 = 1 Heart) * Enchantment Level**
