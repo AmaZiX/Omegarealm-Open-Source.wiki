@@ -1,5 +1,6 @@
 # Omegarealm Open Source
 The place where the enchantments live.
+Where the custom plugins happen.
 
 # Enchantment List (Currently Updating)
 ### Shield
